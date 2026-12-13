@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天体色数® 会員サイト</title>
+<meta name="claude:search" content="天体色数鑑定師養成講座を受講した人向けの限定サイト。予習用テキストと動画、講座予約、修了後のお仕事の始め方、予習ページの天体色数図自動計算ツール、オプションの鑑定書作成ツール、天体色数協会の案内とルール、認定講師養成講座の案内をタブで切り替えて読める。深い夜空色とシャンパンゴールドの線、フルーツ・オブ・ライフとホロスコープの図をあしらった上品な会員ページ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1326);--pearl:light-dark(#f5f6fa,#151b33);--ink:light-dark(#1c2340,#eceef6);--sub:light-dark(#5b6280,#aab0c8);--gold:light-dark(#a8834a,#d6b47a);--tq:light-dark(#23939a,#5cc6cb);--night:#141a36;--line:light-dark(#e3e1da,#2a3150)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.95 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;letter-spacing:.03em;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Shippori Mincho","Hiragino Mincho ProN",serif;font-weight:600;line-height:1.4;margin:0;letter-spacing:.06em}
+a{color:var(--tq)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.en{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.04em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{--o1:light-dark(rgba(242,238,251,.86),rgba(24,30,64,.86));--o2:light-dark(rgba(249,244,236,.78),rgba(22,38,58,.82));background:linear-gradient(160deg,var(--o1),var(--o2)),url(img/beach.jpg) center/cover;color:var(--ink);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;padding-block:56px 48px}
+.hero .en{color:var(--gold);font-size:20px}
+.hero h1{font-size:clamp(30px,5vw,46px);margin:10px 0 20px;font-weight:500;line-height:1.35}
+.hero h1 small{display:block;font-size:.5em;letter-spacing:.2em;color:var(--gold);margin-bottom:8px}
+.hero p{margin:0;font-size:15.5px;color:var(--sub);max-width:28em}
+.hero .hr{width:56px;height:1px;background:var(--gold);margin:22px 0}
+.hero svg{width:100%;max-width:440px;height:auto;display:block;margin-left:auto;color:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wheel{transform-origin:200px 200px;animation:spin 240s linear infinite}
+@media(max-width:720px){.hero .wrap{grid-template-columns:1fr;padding-top:36px}.hero svg{max-width:300px;margin:0 auto}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="en">For certified readers</span>
+      <h1><small>会員サイト</small>今日から始める<br>天体色数®</h1>
+      <p>ホロスコープ・数秘・色彩心理を掛け合わせた天体色数。<br>予習から予約、修了後のお仕事まで、必要なことはぜんぶここにまとめました！</p>
+      <div class="hr"></div>
+      <p class="en" style="color:var(--gold);font-size:17px">Astrology × Numerology × Color</p>
+    </div>
+    <svg viewBox="0 0 400 400" role="img" aria-label="フルーツ・オブ・ライフの図形をホロスコープの輪と12色の星が囲むイラスト">
+      <g class="wheel">
+        <circle cx="200" cy="200" r="185" fill="none" stroke="#c29a5c" stroke-opacity=".35" stroke-width=".8"/>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#c29a5c" stroke-opacity=".6" stroke-width=".8"/>
+        <g stroke="#c29a5c" stroke-opacity=".35" stroke-width=".8">
+          <line x1="350" y1="200" x2="385" y2="200"/><line x1="329.9" y1="125" x2="360.2" y2="107.5"/><line x1="275" y1="70.1" x2="292.5" y2="39.8"/><line x1="200" y1="50" x2="200" y2="15"/><line x1="125" y1="70.1" x2="107.5" y2="39.8"/><line x1="70.1" y1="125" x2="39.8" y2="107.5"/><line x1="50" y1="200" x2="15" y2="200"/><line x1="70.1" y1="275" x2="39.8" y2="292.5"/><line x1="125" y1="329.9" x2="107.5" y2="360.2"/><line x1="200" y1="350" x2="200" y2="385"/><line x1="275" y1="329.9" x2="292.5" y2="360.2"/><line x1="329.9" y1="275" x2="360.2" y2="292.5"/>
+        </g>
+        <g>
+          <circle cx="364.2" cy="156" r="6" fill="#d9534f"/><circle cx="320.2" cy="79.8" r="6" fill="#ef8a7c"/><circle cx="244" cy="35.8" r="6" fill="#ee9b3b"/><circle cx="156" cy="35.8" r="6" fill="#d4a537"/><circle cx="79.8" cy="79.8" r="6" fill="#f1d24a"/><circle cx="35.8" cy="156" r="6" fill="#a6a33a"/><circle cx="35.8" cy="244" r="6" fill="#4fae7a"/><circle cx="79.8" cy="320.2" r="6" fill="#2bb5b8"/><circle cx="156" cy="364.2" r="6" fill="#4a95dc"/><circle cx="244" cy="364.2" r="6" fill="#3550b0"/><circle cx="320.2" cy="320.2" r="6" fill="#8a5cc7"/><circle cx="364.2" cy="244" r="6" fill="#c8458f"/>
+        </g>
+      </g>
+      <g fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width=".9">
+        <circle cx="200" cy="200" r="20"/>
+        <circle cx="240" cy="200" r="20"/><circle cx="220" cy="234.6" r="20"/><circle cx="180" cy="234.6" r="20"/><circle cx="160" cy="200" r="20"/><circle cx="180" cy="165.4" r="20"/><circle cx="220" cy="165.4" r="20"/>
+        <circle cx="280" cy="200" r="20"/><circle cx="240" cy="269.3" r="20"/><circle cx="160" cy="269.3" r="20"/><circle cx="120" cy="200" r="20"/><circle cx="160" cy="130.7" r="20"/><circle cx="240" cy="130.7" r="20"/>
+      </g>
+      <g stroke="#c29a5c" stroke-opacity=".45" stroke-width=".6">
+        <polygon fill="none" points="280,200 240,269.3 160,269.3 120,200 160,130.7 240,130.7"/>
+        <polygon fill="none" points="280,200 160,269.3 160,130.7"/><polygon fill="none" points="240,269.3 120,200 240,130.7"/>
+      </g>
+      <circle cx="200" cy="200" r="5" fill="#c29a5c"/>
+      <g fill="#c29a5c" opacity=".8"><circle cx="330" cy="40" r="1.4"/><circle cx="60" cy="30" r="1.1"/><circle cx="20" cy="330" r="1.3"/><circle cx="380" cy="360" r="1"/><circle cx="110" cy="390" r="1"/></g>
+    </svg>
+  </div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:2px;overflow-x:auto;padding-block:8px;scrollbar-width:none;justify-content:safe center}
+nav a{flex:none;text-decoration:none;color:var(--sub);font-size:14.5px;padding:10px 16px;min-height:44px;display:flex;align-items:center;gap:8px;border-bottom:1px solid transparent}
+nav a span{font-family:"Cormorant Garamond",serif;font-size:16px;color:var(--gold)}
+nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--gold)}
+nav a:focus-visible,.btn:focus-visible,.pn a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+</style>
+<nav aria-label="ページ"><div class="wrap" id="nav"></div></nav>
+
+<style>
+main{padding:56px 0 72px}
+.page{display:none}.page.on{display:block;animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+.head{text-align:center;margin-bottom:40px}
+.photo{display:block;width:100%;max-width:520px;aspect-ratio:16/9;object-fit:cover;border-radius:24px;margin:30px auto 0;box-shadow:0 12px 32px light-dark(rgba(28,35,64,.1),rgba(0,0,0,.35))}
+.photo.wide{max-width:760px;aspect-ratio:auto}
+.rep{display:grid;grid-template-columns:140px minmax(0,1fr);gap:28px;align-items:center;margin-top:48px;padding:32px;border-radius:24px;background:var(--pearl)}
+.rep img{width:140px;height:140px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--gold)}
+.rep .en{color:var(--gold);font-size:17px}
+.rep h4{font-size:24px;margin:2px 0 6px}
+.rep .role{font-size:13.5px;color:var(--sub);margin:0 0 10px}
+.rep p.msg{margin:0;font-size:15px}
+@media(max-width:600px){.rep{grid-template-columns:1fr;text-align:center;justify-items:center}}
+.menkara{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center;padding:28px;border-radius:24px;background:var(--pearl)}
+.menkara img{width:100%;display:block;border-radius:16px;background:#fff;image-rendering:pixelated}
+.menkara h4{font-size:19px;margin-bottom:8px}
+.menkara p{color:var(--sub);font-size:15px;margin:0 0 18px}
+@media(max-width:760px){.menkara{grid-template-columns:1fr}}
+.soon{text-align:center;padding:56px 24px;border-radius:24px;border:1px dashed var(--gold);background:var(--pearl)}
+.soon .en{color:var(--gold);font-size:26px}
+.soon h4{font-size:20px;margin:6px 0 8px}
+.soon p{color:var(--sub);margin:0}
+.sky{background:linear-gradient(rgba(20,26,54,.5),rgba(20,26,54,.6)),url(img/stars.jpg) center/cover;color:#fff;border-radius:24px;padding:56px 28px;border-top:0!important;max-width:none!important}
+.sky h3{color:#fff}.sky p{color:#e3e6f2!important}
+.ill{width:92px;height:92px;display:block;margin:0 auto 6px}
+.ill .bg{fill:light-dark(#f2eef9,#232a4a)}
+.ill .bg2{fill:light-dark(#e6f3f4,#1d3340)}
+.ill .s{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ill .f{fill:var(--gold)}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px;align-items:center;margin-top:48px;padding:32px;border-radius:24px;background:var(--pearl)}
+.about img{width:100%;max-width:320px;display:block;margin:0 auto;border-radius:50%;background:#fff;box-shadow:0 10px 30px light-dark(rgba(28,35,64,.08),rgba(0,0,0,.3))}
+.about h4{font-size:20px;margin-bottom:8px}
+.about p{margin:0 0 14px;color:var(--sub);font-size:15px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.trio div{background:var(--bg);border-radius:14px;padding:12px 8px;text-align:center;font-size:13px;color:var(--sub)}
+.trio b{display:block;font-family:"Shippori Mincho",serif;font-size:17px;color:var(--ink);font-weight:600}
+@media(max-width:760px){.about{grid-template-columns:1fr;padding:24px}}
+.head .en{color:var(--gold);font-size:19px}
+.page h2{font-size:clamp(25px,3.6vw,34px);margin:4px 0 14px}
+.lead{color:var(--sub);margin:0 auto;max-width:34em;font-size:15.5px}
+.page h3{font-size:19px;margin:56px 0 20px;display:flex;align-items:center;gap:16px}
+.page h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px 26px;position:relative;box-shadow:0 8px 28px light-dark(rgba(28,35,64,.06),rgba(0,0,0,.25))}
+.card::before{content:"";position:absolute;top:26px;right:24px;width:8px;height:8px;border-radius:50%;background:var(--gold);opacity:.7}
+.card h4{font-size:18px;margin:0 0 10px}
+.card p{margin:0 0 16px;color:var(--sub);font-size:14.5px}
+.card p:last-child{margin-bottom:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 26px;border-radius:99px;background:var(--night);color:#f3efe6;text-decoration:none;font-size:14.5px;letter-spacing:.08em;border:1px solid var(--night);transition:background .25s,color .25s}
+.btn:hover{background:transparent;color:var(--ink);border-color:var(--ink)}
+:root[data-theme=dark] .btn,.btn.g{background:var(--gold);border-color:var(--gold);color:#141a36}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{background:var(--gold);border-color:var(--gold);color:#141a36}}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--gold)}
+.btn.o:hover{background:var(--gold);color:#141a36}
+.btn.off{background:transparent;color:var(--sub);border:1px dashed var(--line);pointer-events:none}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.note{font-size:13px;color:var(--sub);margin-top:10px}
+.panel{background:light-dark(linear-gradient(135deg,#f6f1fa 0%,#fbf7ee 50%,#eef6f7 100%),linear-gradient(135deg,#1c2246,#1a2a3c));color:var(--ink);padding:40px 36px;position:relative;overflow:hidden;border-radius:24px}
+.panel::after{content:"";position:absolute;right:-50px;top:-50px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,light-dark(rgba(214,180,122,.25),rgba(214,180,122,.15)),transparent 70%)}
+.panel .num{font-family:"Shippori Mincho",serif;font-size:clamp(32px,5.5vw,46px);color:var(--gold);line-height:1.2}
+.panel .num small{font-size:.45em;margin-left:4px}
+.panel p{margin:6px 0 0;color:var(--sub);font-size:14.5px;position:relative;z-index:1}
+.panel .btn{background:var(--gold);border-color:var(--gold);color:#fff}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;align-items:baseline;padding:22px 8px;border-bottom:1px dashed var(--line)}
+.steps b.n{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;color:var(--gold);line-height:1}
+.steps strong{display:block;font-family:"Shippori Mincho",serif;font-weight:600;font-size:17px;margin-bottom:2px}
+.steps span{color:var(--sub);font-size:14.5px}
+.texts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:4px}
+.texts figure{margin:0}
+.texts img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:12px;background:#fff}
+.texts figcaption{font-size:12.5px;color:var(--sub);text-align:center;margin-top:6px}
+.install{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:start;margin-top:28px;padding:32px;background:var(--pearl);border-radius:24px}
+.install figure{margin:0}
+.install img{display:block;width:100%;border:1px solid var(--line);border-radius:14px}
+.install figcaption{font-size:12.5px;color:var(--sub);text-align:center;margin-top:6px}
+.install img.phone{aspect-ratio:16/9;object-fit:cover;border:0;border-radius:18px;margin-bottom:18px}
+.install h4{font-size:19px;margin-bottom:6px}
+.install p{margin:0 0 14px;color:var(--sub);font-size:14.5px}
+.how{margin:0 0 16px;padding:0;list-style:none;counter-reset:h}
+.how li{counter-increment:h;display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.how li::before{content:counter(h);grid-row:span 2;width:28px;height:28px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:17px}
+.how strong{font-weight:500}
+.how span{color:var(--sub);font-size:14px}
+.os{display:grid;gap:10px}
+.os div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px}
+.os b{display:block;font-family:"Shippori Mincho",serif;color:var(--gold);font-weight:600;margin-bottom:2px}
+@media(max-width:760px){.install{grid-template-columns:1fr;padding:22px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);padding:6px 16px;font-size:13.5px;color:var(--sub);border-radius:99px}
+.free{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--pearl)}
+.free div{padding:26px 12px;text-align:center;font-size:14px;color:var(--sub);border-right:1px solid var(--line)}
+.free div:last-child{border-right:0}
+.free div b{display:block;font-family:"Shippori Mincho",serif;font-size:30px;font-weight:600;color:var(--gold);margin-bottom:4px}
+.rule{padding:16px 20px;border-left:3px solid var(--gold);border-radius:4px 14px 14px 4px;background:var(--pearl);margin:0 0 10px}
+.rule strong{display:block;font-weight:500}
+.rule span{color:var(--sub);font-size:14.5px}
+.rule.w{border-left-color:light-dark(#e0a3a3,#c98585)}
+.price{display:flex;flex-wrap:wrap;gap:36px;align-items:flex-end;position:relative;z-index:1}
+.quote{text-align:center;margin:64px auto 0;max-width:34em;padding-top:40px;border-top:1px solid var(--line)}
+.quote h3{justify-content:center;margin:0 0 14px}.quote h3::after{display:none}
+.quote p{color:var(--sub);margin:0}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:64px;padding-top:28px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;min-height:44px;display:flex;flex-direction:column;justify-content:center;padding:8px 4px;color:var(--ink);font-family:"Shippori Mincho",serif;font-size:16px}
+.pn a small{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:15px;color:var(--gold)}
+.pn a.next{margin-left:auto;text-align:right}
+</style>
+<main class="wrap">
+
+<!-- 1 はじめに -->
+<section class="page" id="home" data-t="はじめに" data-en="Welcome">
+  <div class="head"><svg class="ill" viewBox="0 0 88 88" aria-hidden="true"><circle class="bg" cx="44" cy="44" r="40"/><path class="s" d="M52 24a20 20 0 1 0 12 30 16 16 0 1 1-12-30z"/><path class="f" d="M24 22l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z"/><circle class="f" cx="66" cy="30" r="1.6"/><circle class="f" cx="22" cy="58" r="1.2"/></svg><span class="en">Welcome</span><h2>天体色数の世界へ、ようこそ</h2>
+  <p class="lead">基本・理論から、実際に鑑定できるレベルまでしっかり学べます！はじめてさんでも大丈夫なカリキュラムなので、安心して飛び込んできてくださいね♪</p><img class="photo" src="img/session.jpg" alt="鑑定セッションで笑顔で話す女性" loading="lazy"></div>
+  <div class="rep" style="margin:0 0 40px">
+    <img src="img/aiko.jpg" alt="マスター講師 日高愛子" loading="lazy">
+    <div>
+      <span class="en">Master instructor</span>
+      <h4>日高愛子</h4>
+      <p class="role">広島市在住</p>
+      <p class="msg">マスター講師の日高愛子です♪ 一緒に天体色数を楽しみましょう！</p>
+    </div>
+  </div>
+  <div class="grid">
+    <div class="card"><h4>本格的な鑑定師として</h4><p>講座が終わったその日から、鑑定師デビューできます！</p></div>
+    <div class="card"><h4>講師として</h4><p>認定講師の資格があれば、自分で鑑定師養成講座を開くこともできちゃいます。</p></div>
+    <div class="card"><h4>副業として</h4><p>空いた時間にだけ活動するのもアリ。活かし方は自由です♪</p></div>
+  </div>
+  <div class="about">
+    <img src="img/color-circle.png" alt="12色とフルーツ・オブ・ライフで描く天体色数図" loading="lazy">
+    <div>
+      <h4>天体色数ってこんなもの</h4>
+      <p>生まれた日時と場所から天体の位置を出して、色と数でメッセージを読み解きます。順番通りにやれば、誰でもちゃんと鑑定結果が出せるのが天体色数のいいところ♪</p>
+      <div class="trio"><div><b>天体</b>ホロスコープ</div><div><b>数</b>カバラ数秘</div><div><b>色</b>色彩心理</div></div>
+    </div>
+  </div>
+
+  <h3>受講までの流れ</h3>
+  <ol class="steps">
+    <li><b class="n">01</b><div><strong>テキストと動画で予習</strong><span>個別にお送りするテキスト2冊と基礎動画（19分）、ツールを受講日までにチェック！</span></div></li>
+    <li><b class="n">02</b><div><strong>講座を予約</strong><span>ご入金後、初回の予約を取ってください。時間の分け方は自由です。</span></div></li>
+    <li><b class="n">03</b><div><strong>3時間の講座を受講</strong><span>終わったら、協会から「鑑定師認定証」が届きます。</span></div></li>
+    <li><b class="n">04</b><div><strong>鑑定師デビュー！</strong><span>講座が終わったその日から、お仕事スタートしてOKです。</span></div></li>
+  </ol>
+</section>
+
+<!-- 2 受講前の準備 -->
+<section class="page" id="prep" data-t="受講前の準備" data-en="Preparation">
+  <div class="head"><svg class="ill" viewBox="0 0 88 88" aria-hidden="true"><circle class="bg2" cx="44" cy="44" r="40"/><path class="s" d="M44 30c-6-4-14-5-20-4v30c6-1 14 0 20 4 6-4 14-5 20-4V26c-6-1-14 0-20 4zM44 30v30"/><path class="s" d="M30 36h8M30 42h8M50 36h8M50 42h8"/></svg><span class="en">Preparation</span><h2>受講前の準備</h2>
+  <p class="lead">受講日までに、テキストと動画をひと通り見て、講座の予約もしておいてね！講座がグッと分かりやすくなります♪</p><img class="photo" src="img/books.jpg" alt="開いた本とノートとコーヒー" loading="lazy"></div>
+  <div class="grid">
+    <div class="card">
+      <h4>テキスト × 2</h4>
+      <p>テキストは個別にお送りします♪ 冊子のテキストは協会から届くけど、先に届いたデータで予習もできちゃいます！</p>
+      <div class="texts">
+        <figure><img src="img/kiso-hajimeni.png" alt="基礎テキストの「はじめに」のページ" loading="lazy"><figcaption>基礎テキスト</figcaption></figure>
+        <figure><img src="img/tanjou-cover.png" alt="誕生色数鑑定士養成講座テキストの表紙" loading="lazy"><figcaption>誕生色数鑑定士テキスト</figcaption></figure>
+      </div>
+      <p class="note">※テキストは鑑定師さん専用です。ほかの人への共有はしないでくださいね</p>
+    </div>
+    <div class="card">
+      <h4>基礎動画（19分）</h4>
+      <p>天体色数の基本がサクッとわかる動画です。受講日までにぜひ見ておいてくださいね！</p>
+      <a class="btn" href="https://youtu.be/Zl-pbiyNLaA" target="_blank" rel="noopener">動画を見る（YouTube）</a>
+    </div>
+  </div>
+
+  <h3>天体色数図 自動計算ツール</h3>
+  <p style="margin-top:-6px">講座の中で使います！受講前にダウンロードしておいてくださいね。</p>
+  <div class="grid">
+    <div class="card">
+      <h4>まずは使い方ガイドを</h4>
+      <p>ツールを開く前に、ガイドをさらっと読んでおいてね♪</p>
+      <a class="btn o" href="https://drive.google.com/file/d/1R7hralGKgVB2zULbZcTXqd78lzAN1Nwl/view?usp=sharing" target="_blank" rel="noopener">使い方ガイドを開く</a>
+    </div>
+    <div class="card">
+      <h4>ツールのダウンロード</h4>
+      <p>PCでもスマホでも開けます！<br>鑑定前の「答え合わせ」にも使えます。</p>
+      <a class="btn" href="https://tentai-sikisuu.github.io/shikizu/" target="_blank" rel="noopener">ツールを開く</a>
+      <p class="note">※鑑定師のみ使用可、ご本人様以外に配布しないでください</p>
+    </div>
+    <div class="card">
+      <h4>困ったときは</h4>
+      <p>「使い方がわからない！」「こんなときはどうするの？」「表示を確認したい」などは、オープンチャットで聞けます。</p>
+      <a class="btn o" href="https://x.gd/MYZDW" target="_blank" rel="noopener">天体色数自動ツール質問窓口</a>
+    </div>
+  </div>
+
+  <div class="install">
+    <figure><img src="img/tool.png" alt="天体色数図 自動計算ツールの入力画面" loading="lazy"><figcaption>天体色数図 自動計算ツールの画面</figcaption></figure>
+    <div>
+      <img class="phone" src="img/phone.jpg" alt="スマホを見て微笑む女性" loading="lazy">
+      <h4>スマホにアプリみたいに入れる方法♪</h4>
+      <p>ホーム画面に追加しておくと、アイコンをタップするだけですぐ開けて便利です！</p>
+      <ol class="how">
+        <li><strong>スマホでツールを開く</strong><span>上の「ツールを開く」ボタンをタップ</span></li>
+        <li><strong>いつものブラウザで開き直す</strong><span>LINEなどの中で開いたときは、メニューから「ブラウザで開く」を選んでね</span></li>
+        <li><strong>ホーム画面に追加</strong><span>下の手順でホーム画面に追加したら完了！</span></li>
+      </ol>
+      <div class="os">
+        <div><b>iPhoneの方</b><span>Safariで開く → 下の共有ボタン（□に↑のマーク）→「ホーム画面に追加」→「追加」</span></div>
+        <div><b>Androidの方</b><span>Google Chromeで開く → 右上の「︙」→「ホーム画面に追加」→「追加」</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>ツールを使うときの大切なお願い</h3>
+  <div class="rule w"><strong>ご本人だけで使ってね</strong><span>ツールのURLなどを、ほかの人に共有したり譲ったりはできません。</span></div>
+  <div class="rule w"><strong>鑑定書・文章の転載や再配布はNG</strong><span>表示される鑑定結果や文章を、お客様以外の人に売ったり配ったり、教材として使ったりはできません。自分の鑑定・セッションでお客様に鑑定書を渡すのはOKです！</span></div>
+  <div class="rule w"><strong>天体色数®のコンテンツを勝手に使わないでね</strong><span>体系や教材を使って、無断で講座や独自の鑑定システムをそのまま売ることはできません。</span></div>
+  <div style="margin-top:20px"><a class="btn o" href="https://drive.google.com/file/d/1PP2efYKoqsGzhpayJaJJ6cN6TC-xFvMe/view?usp=sharing" target="_blank" rel="noopener">利用規約・禁止事項を見る</a></div>
+
+  <h3>講座のご予約</h3>
+  <p style="margin-top:-6px">講座は全部で3時間。時間の取り方は、好きなように選んでOKです！</p>
+  <div class="grid">
+    <div class="card"><h4>1時間 × 3回</h4><p>少しずつ、自分のペースで学びたい方に。</p><a class="btn" href="https://timerex.net/s/pikoroll081212_c467/593f7022" target="_blank" rel="noopener">1時間枠を予約</a></div>
+    <div class="card"><h4>2時間 ＋ 1時間</h4><p>2回に分けて受けたい方に。</p><div class="btns"><a class="btn" href="https://timerex.net/s/pikoroll081212_c467/41b696e4" target="_blank" rel="noopener">2時間枠を予約</a><a class="btn o" href="https://timerex.net/s/pikoroll081212_c467/593f7022" target="_blank" rel="noopener">1時間枠</a></div></div>
+    <div class="card"><h4>3時間 一度に</h4><p>1日でまとめて受けたい方に。</p><a class="btn" href="https://timerex.net/s/pikoroll081212_c467/063a6fae" target="_blank" rel="noopener">3時間枠を予約</a></div>
+  </div>
+  <h4 style="margin:28px 0 12px;font-size:17px">予約のときのお願い</h4>
+  <div class="rule"><strong>ご入金後に、初回の予約を取ってくださいね</strong></div>
+  <div class="rule"><strong>日程変更はもちろんOK！</strong><span>自分でキャンセル・予約の取り直しをしてくださいね。</span></div>
+</section>
+
+<!-- 3 復習動画 -->
+<section class="page" id="review" data-t="復習動画" data-en="Review">
+  <div class="head"><svg class="ill" viewBox="0 0 88 88" aria-hidden="true"><circle class="bg2" cx="44" cy="44" r="40"/><rect class="s" x="20" y="28" width="48" height="32" rx="7"/><path class="f" d="M40 36.5v15l12-7.5z"/><path class="s" d="M30 66h28"/></svg><span class="en">Review</span><h2>復習動画</h2>
+  <p class="lead">講座のおさらいに使える動画を、ここに少しずつ置いていきます♪</p></div>
+  <div class="soon">
+    <span class="en">Coming soon</span>
+    <h4>ただいま準備中です</h4>
+    <p>動画がアップされたら、ここに追加していくのでお楽しみに！</p>
+  </div>
+</section>
+
+<!-- 4 修了後 -->
+<section class="page" id="after" data-t="修了後" data-en="Congratulations">
+  <div class="head"><svg class="ill" viewBox="0 0 88 88" aria-hidden="true"><circle class="bg2" cx="44" cy="44" r="40"/><circle class="s" cx="44" cy="38" r="13"/><path class="s" d="M37 49l-5 16 7-4 5 6 3-15M51 49l5 16-7-4-5 6"/><path class="f" d="M44 31l2 4.2 4.6.6-3.3 3.2.8 4.6-4.1-2.2-4.1 2.2.8-4.6-3.3-3.2 4.6-.6z"/></svg><span class="en">Congratulations</span><h2>修了おめでとうございます</h2>
+  <p class="lead">養成講座おつかれさまでした！協会から認定証が届きます♪ お仕事はすぐに始めてOKです！</p><img class="photo" src="img/bouquet.jpg" alt="芝生に置かれたピンクの花束" loading="lazy"></div>
+  <div class="grid">
+    <div class="card"><h4>鑑定料は自由に</h4><p>金額は自分で決めてOKです。</p></div>
+    <div class="card"><h4>まずは身近な人から</h4><p>はじめは家族や友だちを鑑定して、慣れていくのがおすすめ！</p></div>
+    <div class="card"><h4>鑑定書づくりも学びに</h4><p>AIやエクセル、Canvaで鑑定書を自分で作ってみるのも、すごくいい練習になります。</p></div>
+  </div>
+  <h3>認定講師の資格を持っている方へ</h3>
+  <p>翌日からでも、自分のサービスに取り入れてOK！講座内容はそのまま使っても、アレンジしても大丈夫です。<br><span class="note">＊鑑定師・講師の認定証、テキストは天体色数協会発行のみです。</span></p>
+  <h3>今の活動にもすぐ取り入れられる</h3>
+  <p>天体色数はカラー・数・占星術がまるっと入っているから、こんな分野ですでに活躍している方にも取り入れやすいんです。</p>
+  <ul class="chips">
+    <li>カラーセラピスト</li><li>オーラソーマ</li><li>数秘鑑定</li><li>タロットリーディング</li><li>カードリーディング</li><li>生命の樹カウンセラー</li><li>パワーストーン</li><li>チャクラヒーラー</li><li>シンギングボウル</li><li>クリスタルボウル奏者</li><li>アロマセラピスト</li><li>オルゴナイト製作</li><li>幾何学アート</li><li>曼荼羅アート</li>
+  </ul>
+  <p class="note">みなさんのいろんなサービスに、天体色数が役立ちますように✨</p>
+
+  <h3>修了後も安心♪</h3>
+  <div class="card"><h4>フォローアップ講座</h4><p>鑑定士として戸惑うことがあった場合、フォローアップ講座も受講可能です。</p></div>
+
+  <h3>鑑定書作成ツール（オプション）</h3>
+  <p style="margin-top:-6px">鑑定書づくりの手間がグッと減って、そのぶんお客様と向き合う時間に集中できます！</p>
+  <div class="panel">
+    <div class="price"><div><p class="en" style="color:var(--gold);font-size:17px;margin:0">Normal / Business / Kids</p><div class="num">39,800<small>円</small></div></div></div>
+    <p style="margin-top:18px">ノーマル／ビジネス／子供鑑定 の3種類。編集機能つきなので、文章を自分の言葉に変えることもできちゃいます♪ 気になる方は気軽に声かけてくださいね！</p>
+    <div class="btns" style="margin-top:22px;position:relative;z-index:1"><a class="btn" href="https://youtu.be/6BWwgCXYLIs" target="_blank" rel="noopener">解説動画を見る</a></div>
+  </div>
+</section>
+
+<!-- 5 ステップアップ -->
+<section class="page" id="next" data-t="ステップアップ" data-en="Next stage">
+  <div class="head"><svg class="ill" viewBox="0 0 88 88" aria-hidden="true"><circle class="bg" cx="44" cy="44" r="40"/><path class="s" d="M24 60h40M30 60V44M58 60V44M44 60V36"/><path class="f" d="M44 18l3 6.4 7 .9-5.1 4.8 1.3 6.9L44 33.6l-6.2 3.4 1.3-6.9-5.1-4.8 7-.9z"/><circle class="f" cx="30" cy="40" r="2.4"/><circle class="f" cx="58" cy="40" r="2.4"/></svg><span class="en">Next stage</span><h2>ステップアップ講座</h2>
+  <p class="lead">鑑定師のその先へ！天体色数をもっと深めたい方、広めたい方のための講座です。</p><img class="photo" src="img/smile.jpg" alt="青いワンピースで微笑む女性" loading="lazy"></div>
+  <h3>認定講師養成講座</h3>
+  <p style="margin-top:-6px">自分で鑑定師養成講座を開ける上級コース！天体色数の鑑定師さんを広げることを、お仕事にしたい方のための講座です。</p>
+  <div class="panel">
+    <div class="price">
+      <div><p>通常</p><div class="num" style="color:var(--ink)">198,000<small>円</small></div></div>
+      <div><p>鑑定師コース受講済の方は差額で</p><div class="num">143,000<small>円</small></div></div>
+    </div>
+  </div>
+  <h4 style="margin:32px 0 14px;font-size:17px">講師になったら</h4>
+  <div class="grid">
+    <div class="card"><h4>価格は自由に</h4><p>鑑定師養成コースの価格は、自分で決めてOKです。</p></div>
+    <div class="card"><h4>組み合わせも自由に</h4><p>ビジネス講座やカウンセリング講座など、オリジナル講座と組み合わせて開くのも自由です！</p></div>
+  </div>
+  <p class="note" style="margin-top:24px">気になる方は、気軽に声かけてくださいね♪</p>
+  <h3>そのほかの講座</h3>
+  <div class="grid">
+    <div class="card"><h4>選択色数鑑定士</h4><p>選んだ日時の天体から、その日のメッセージを読み解けるようになります。</p></div>
+    <div class="card"><h4>選択色数鑑定養成講座</h4><p>選択色数鑑定士を養成できるようになる講座です。</p></div>
+  </div>
+  <p style="margin-top:18px;text-align:center;font-family:'Shippori Mincho',serif;font-size:18px">✨ 宙よみができるようになります ✨</p>
+
+  <div class="quote sky">
+    <h3>天体色数®の可能性を、もっと自由に。</h3>
+    <p>「自分のことをもっと知る」「自分らしさに気づく」「その人の可能性を一緒に見つける」――そんな時間が、一人でも多くの方に届いていったら嬉しいです。</p>
+  </div>
+</section>
+
+<!-- 6 協会 -->
+<section class="page" id="rules" data-t="天体色数協会について" data-en="Association">
+  <div class="head"><svg class="ill" viewBox="0 0 88 88" aria-hidden="true"><circle class="bg2" cx="44" cy="44" r="40"/><circle class="s" cx="44" cy="44" r="18"/><circle class="s" cx="44" cy="44" r="6"/><circle class="s" cx="44" cy="32" r="6"/><circle class="s" cx="44" cy="56" r="6"/><circle class="s" cx="33.6" cy="38" r="6"/><circle class="s" cx="54.4" cy="38" r="6"/><circle class="s" cx="33.6" cy="50" r="6"/><circle class="s" cx="54.4" cy="50" r="6"/></svg><span class="en">Association</span><h2>天体色数協会について</h2>
+  <p class="lead">資格をとったらすぐ活動OK！しかも資格の期限もありません。</p><img class="photo wide" src="img/kyokai.jpg" alt="天体色数協会のみなさんの集合写真" loading="lazy"></div>
+  <div class="free">
+    <div><b>0円</b>入会金</div>
+    <div><b>0円</b>年会費</div>
+    <div><b>0円</b>更新費</div>
+    <div><b>なし</b>資格期限</div>
+  </div>
+  <div style="margin-top:24px;text-align:center"><a class="btn o" href="https://tentai.amebaownd.com/" target="_blank" rel="noopener">協会ホームページを見る</a></div>
+  <div class="rep">
+    <img src="img/daihyo.jpg" alt="天体色数協会代表 最上ゆみさん" loading="lazy">
+    <div>
+      <span class="en">Representative</span>
+      <h4>最上ゆみ</h4>
+      <p class="role">天体色数協会代表・心理学講師・カウンセラー</p>
+      <p class="msg">自分の個性を輝かせて好きを仕事にしたい40代50代女性のステージアップをサポート</p>
+    </div>
+  </div>
+
+  <h3>卒業生コミュニティ「宙の環」</h3>
+  <div class="rep">
+    <img src="img/sorawa.png" alt="宙の環 SORAWA のロゴ" loading="lazy" style="width:96px;height:96px;justify-self:center">
+    <div>
+      <span class="en">SORAWA</span>
+      <h4>宙の環</h4>
+      <p class="msg">定期的にイベント開催、月1の無料勉強会などを開催しています。長く色彩について学んでいけます。<br>希望の方はLINEグループに追加します✨</p>
+    </div>
+  </div>
+
+  <h3>メンカラ</h3>
+  <div class="menkara">
+    <img src="img/menkara.png" alt="12色のドット絵キャラクター" loading="lazy">
+    <div>
+      <h4>天体色数をキャラクター化したエンタメ系鑑定</h4>
+      <p>無料診断です！自由に使ってシェアしていただいて構いません♪</p>
+      <a class="btn" href="https://tentai-sikisuu.github.io/menkara/" target="_blank" rel="noopener">メンカラ無料診断を開く</a>
+    </div>
+  </div>
+
+  <h3>守ってほしいこと</h3>
+  <p>みんなが自由に活動できるように、禁止事項はなるべく少なくしてます。ここだけ大事にしてくださいね！</p>
+  <div class="rule w"><strong>テキストの全文・算出方法は公開しないでね</strong><span>天体色数の説明文や、説明用の写真などは載せてOKです。そのとき「テキストから引用」などは書かないでくださいね。</span></div>
+  <div class="rule w"><strong>名前を変えての提供はNG</strong><span>名前を変えて、天体色数のテキストや天体色数図をそのまま使ったサービスを出したり、認定証を配ったりはできません。</span></div>
+  <div class="rule"><strong>「天体色数」って添えてもらえたら嬉しいです♪</strong><span>自分のサービスに天体色数を入れるときは、できればサービス名や説明文に「天体色数」と書いてくださいね。</span></div>
+</section>
+
+<div class="pn" id="pn"></div>
+</main>
+
+<style>
+footer{background:var(--pearl);color:var(--sub);padding:36px 0;font-size:12.5px;text-align:center}
+.toku{max-width:640px;margin:0 auto 28px;text-align:left}
+.toku summary{cursor:pointer;text-align:center;font-size:13px;color:var(--sub);text-decoration:underline;min-height:44px;display:flex;align-items:center;justify-content:center;list-style:none}
+.toku summary::-webkit-details-marker{display:none}
+.toku table{width:100%;border-collapse:collapse;background:var(--bg);border-radius:16px;overflow:hidden;font-size:13px;margin-top:8px}
+.toku th,.toku td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.toku th{width:38%;font-weight:500;color:var(--ink);background:var(--pearl)}
+.toku td{color:var(--sub);overflow-wrap:anywhere}
+footer .en{display:block;color:var(--gold);font-size:22px;margin-bottom:4px}
+</style>
+<footer><div class="wrap"><details class="toku" id="tokusho"><summary>特定商取引法に基づく表記</summary><table><tr><th>販売事業者</th><td>日高愛子</td></tr><tr><th>運営責任者</th><td>日高愛子</td></tr><tr><th>所在地</th><td>請求があった場合は遅滞なく開示します</td></tr><tr><th>電話番号</th><td>請求があった場合は遅滞なく開示します</td></tr><tr><th>メールアドレス</th><td>pikoroll081212@gmail.com</td></tr><tr><th>販売価格</th><td>各ページに記載の価格</td></tr><tr><th>商品代金以外の必要料金</th><td>振込手数料</td></tr><tr><th>お支払い方法</th><td>銀行振込</td></tr><tr><th>お支払い時期</th><td>お申し込み後、48時間以内にお振込みください</td></tr><tr><th>サービスの提供時期</th><td>お支払い確認後に、開始日をご案内いたします</td></tr><tr><th>キャンセル・返金</th><td>お申し込み受付後は、キャンセル・返金はできません。</td></tr></table></details><span class="en">Tentai Shikisuu</span>天体色数® 会員サイト　|　このページのURLは受講生の方だけにお伝えしています</div></footer>
+
+<script>
+{
+const pages=[...document.querySelectorAll('.page')];
+const nav=document.getElementById('nav');
+const pn=document.getElementById('pn');
+const nn=i=>String(i+1).padStart(2,'0');
+nav.innerHTML=pages.map((p,i)=>`<a href="#${p.id}"><span>${nn(i)}</span>${p.dataset.t}</a>`).join('');
+const show=()=>{
+  const id=location.hash.slice(1);
+  let i=pages.findIndex(p=>p.id===id);if(i<0)i=0;
+  pages.forEach((p,j)=>p.classList.toggle('on',j===i));
+  nav.querySelectorAll('a').forEach((a,j)=>{if(j===i){a.setAttribute('aria-current','page');a.scrollIntoView({block:'nearest',inline:'nearest'})}else a.removeAttribute('aria-current')});
+  const pr=pages[i-1],nx=pages[i+1];
+  pn.innerHTML=(pr?`<a href="#${pr.id}"><small>← ${pr.dataset.en}</small>${pr.dataset.t}</a>`:'')+(nx?`<a class="next" href="#${nx.id}"><small>${nx.dataset.en} →</small>${nx.dataset.t}</a>`:'');
+  if(id)document.querySelector('nav').scrollIntoView({block:'start'});
+};
+window.addEventListener('hashchange',show);
+show();
+}
+</script>
+</body>
+</html>
